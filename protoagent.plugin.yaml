@@ -12,7 +12,7 @@ description: >-
   there, via the cowork:folder_changed watch verifier), and a guided
   /setup-cowork onboarding. Ships skills plus that one verifier: no tools,
   routes, or surfaces.
-  Document skills require execute_code (bundled with the cowork-stack bundle)
+  Document skills require execute_code (bundled with the cowork-archetype bundle)
   and the pip packages declared below (install via the console's
   install-deps action).
 enabled: false
