@@ -25,12 +25,15 @@ are all-rights-reserved and are not used here; a test tripwire
 
 ## Install
 
-Normally installed by the [`cowork-stack`](https://github.com/protoLabsAI/cowork-stack)
-bundle (picked as the **Cowork** archetype in setup or fleet-create). Standalone:
+Normally installed by the [`cowork-archetype`](https://github.com/protoLabsAI/cowork-archetype)
+bundle (picked as the **Cowork** archetype in setup or fleet-create). Standalone,
+from a protoAgent checkout:
 
 ```
-plugin install https://github.com/protoLabsAI/cowork-plugin
+python -m server plugin install https://github.com/protoLabsAI/cowork-plugin
 ```
+
+Or use **Settings → Plugins → Install from URL** in the console.
 
 Then enable `cowork` and run install-deps for the `requires_pip` packages.
 Document skills expect the `execute_code` plugin to be enabled.
